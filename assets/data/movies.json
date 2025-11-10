@@ -1,0 +1,64 @@
+{
+  "sections": [
+    {
+      "id": "best_picks",
+      "title": "Tus mejores elecciones, de cada servicio",
+      "movies": [
+        {
+          "id": "avatar_the_way_of_water",
+          "title": "Avatar: The Way of Water",
+          "synopsis": "Jake Sully y Neytiri han formado una familia en Pandora, pero cuando una antigua amenaza reaparece se ven obligados a abandonar su hogar y explorar nuevas regiones oceánicas.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+          "backdropUrl": "https://m.media-amazon.com/images/S/pv-target-images/16627900db04b76fae3b64266ca161511422059cd24062fb5d900971003a0b70._SX1080_FMjpg_.jpg",
+          "trailerUrl": "assets/videos/avatar_trailer.mp4",
+          "services": ["disney_plus"]
+        },
+        {
+          "id": "corpse_bride",
+          "title": "Corpse Bride",
+          "synopsis": "Un tímido novio practica sus votos en el bosque y accidentalmente despierta a una novia zombi que lo arrastra al inframundo.",
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTMzNzUzMzA5Ml5BMl5BanBnXkFtZTcwNTIzMTEzMw@@._V1_.jpg",
+          "backdropUrl": "https://www.otroscines.com/media/cache/imagen_principal/images/fotos/el-cadaver-de-la-novia.jpg",
+          "trailerUrl": "assets/videos/corpse_bride_trailer.mp4",
+          "services": ["max", "apple_tv"]
+        },
+        {
+          "id": "the_nightmare_before_christmas",
+          "title": "The Nightmare Before Christmas",
+          "synopsis": "Jack Skellington descubre la Navidad y decide secuestrar a Santa Claus para llevar la festividad a Halloween Town.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+          "backdropUrl": "https://m.media-amazon.com/images/M/MV5BNzc5NzJlMzItODY0OC00NzRiLTk4ZmMtZmM3ZDA3Y2U4OGI4XkEyXkFqcGdeQXVyNzU1NzE3NTg@._V1_QL75_UX500_CR0,47,500,281_.jpg",
+          "trailerUrl": "assets/videos/nightmare_trailer.mp4",
+          "services": ["disney_plus"]
+        },
+        {
+          "id": "yellowstone",
+          "title": "Yellowstone",
+          "synopsis": "Los Dutton protegen el rancho más grande de Estados Unidos enfrentándose a políticos, corporaciones y a los gobiernos indígenas vecinos.",
+          "posterUrl": "https://i5.walmartimages.com/seo/Yellowstone-Movie-Poster-TV-Series-Glossy-Quality-Paper-No-Frame-Photo-Art-Print-Size-16x20_71d80f1a-cef4-4451-868c-3e3fecd69796.4bf2d2f4dcc51bf991704200d106bf2f.jpeg",
+          "backdropUrl": "https://images.paramount.tech/uri/mgid:arc:imageassetref:ws.paramountnetwork.com:f5d62d06-cf5b-465b-83a9-63947c61004f?quality=0.7&gen=ntrn&format=webp&crop=true&width=660",
+          "trailerUrl": "assets/videos/yellowstone_trailer.mp4",
+          "services": ["paramount_plus"]
+        },
+        {
+          "id": "rick_and_morty",
+          "title": "Rick and Morty",
+          "synopsis": "Un científico alcohólico arrastra a su nieto en aventuras intergalácticas que desafían las leyes del espacio-tiempo.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/8kOWDBK6XlPUzckuHDo3wwVRFwt.jpg",
+          "backdropUrl": "https://media.wired.com/photos/59323fc09be5e55af6c23c22/3:2/w_2560%2Cc_limit/rick-and-morty1.jpg",
+          "trailerUrl": "assets/videos/rick_and_morty_trailer.mp4",
+          "services": ["max"]
+        },
+        {
+          "id": "braveheart",
+          "title": "Braveheart",
+          "synopsis": "William Wallace lidera a los escoceses en una rebelión contra la opresión inglesa en busca de libertad.",
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "backdropUrl": "https://m.media-amazon.com/images/S/pv-target-images/4895f6a0cdede1cf8f9d4789ede2fade19c10d953f743f8770dd0a8e8f35905f._SX1080_FMjpg_.jpg",
+          "trailerUrl": "assets/videos/braveheart_trailer.mp4",
+          "services": ["prime_video"]
+        }
+      ]
+    }
+  ]
+}

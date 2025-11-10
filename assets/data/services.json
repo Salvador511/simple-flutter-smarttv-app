@@ -1,0 +1,46 @@
+{
+  "services": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "logoUrl": "https://images.ctfassets.net/4cd45et68cgf/Rx83JoRDMkYNlMC9MKzcB/2b14d5a59fc3937afd3f03191e19502d/Netflix-Symbol.png?w=700&h=456",
+      "brandColor": "#030303"
+    },
+    {
+      "id": "prime_video",
+      "name": "Prime Video",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Amazon_Prime_Video_logo_%282024%29.svg/1024px-Amazon_Prime_Video_logo_%282024%29.svg.png",
+      "brandColor": "#00A8E1"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png",
+      "brandColor": "#FF0000"
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Max_logo.svg/1280px-Max_logo.svg.png",
+      "brandColor": "#f1f1f1"
+    },
+    {
+      "id": "paramount_plus",
+      "name": "Paramount+",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/1200px-Paramount_Plus.svg.png",
+      "brandColor": "#f1f1f1"
+    },
+    {
+      "id": "disney_plus",
+      "name": "Disney+",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/512px-Disney%2B_logo.svg.png",
+      "brandColor": "#113CCF"
+    },
+    {
+      "id": "apple_tv",
+      "name": "Apple TV+",
+      "logoUrl": "https://images.seeklogo.com/logo-png/35/2/apple-tv-plus-logo-png_seeklogo-350508.png",
+      "brandColor": "#f1f1f1"
+    }
+  ]
+}
